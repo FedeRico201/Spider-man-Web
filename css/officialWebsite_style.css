@@ -1,0 +1,114 @@
+html{
+    scroll-behavior: smooth;
+    background-color: #1f1f1f;
+}
+
+h1, h2 {
+    text-align: center;
+    font-size: 70px;    
+    color: white;
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 2px #2217eb;
+    paint-order: stroke fill;
+    text-shadow: 4px 4px 0px #d53737;
+}
+
+label, input{
+    text-align: center;
+    align-items: center;
+    font-size: 30px;    
+    color: white;
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 2px #2217eb;
+    paint-order: stroke fill;
+    text-shadow: 2px 2px 0px #d53737;
+    margin: 10px;
+}
+
+#checkbox, #radio{
+    width: 20px;
+    height: 20px;
+    margin: 2%;
+}
+
+input:hover{
+    text-align: center;
+    font-size: 30px;    
+    color: rgb(209, 209, 209);
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 2px #1b12ba;
+    paint-order: stroke fill;
+    text-shadow: 2px 2px 0px #9d2929;
+    margin: 10px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.nav_button {
+    list-style-type: none;
+    display: flex;
+    gap: 20%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.5em;
+    background-color: #d53737;
+    color: white;
+    border-radius: 5px;
+    border: 2px solid #0d0d0d;
+    font-family: 'Bangers', cursive;
+    height: 50px;
+    width: auto;
+}
+
+a, a:visited {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: rgba(230, 230, 230, 0.639)
+}
+
+nav {
+    display: flex;
+    gap: 20%;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.5em;
+    height: 100%;
+    width: 100%;
+}
+
+embed{
+    width: 100%;
+    height: 100vh;
+}
+
+footer {
+    text-align: center;
+    font-size: 1em;
+    color: #ffffff;
+    margin: 20px;
+}
+
+form{
+    font-size: 1.5em;
+    text-align: center;
+    background-color: #d53737;
+    margin: 5%;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #0f4377a3;
+    color: white;
+    border: 2px solid #d53737;
+}

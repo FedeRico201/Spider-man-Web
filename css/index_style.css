@@ -1,0 +1,156 @@
+html{
+    scroll-behavior: smooth;
+    background-color: #1f1f1f;
+}
+
+h1, h2 {
+    text-align: center;
+    font-size: 70px;    
+    color: white;
+    font-family: 'Bangers', cursive;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 2px #2217eb;
+    paint-order: stroke fill;
+    text-shadow: 4px 4px 0px #d53737;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+#header_spiderman {
+    text-align: center;
+    justify-content: center;
+    margin: 50px;
+}
+
+.nav_button {
+    list-style-type: none;
+    display: flex;
+    gap: 20%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.5em;
+    background-color: #d53737;
+    color: white;
+    border-radius: 5px;
+    border: 2px solid #0d0d0d;
+    font-family: 'Bangers', cursive;
+    height: 50px;
+    width: auto;
+}
+
+a, a:visited {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: rgba(230, 230, 230, 0.639)
+}
+
+nav {
+    display: flex;
+    gap: 20%;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.5em;
+    height: 100%;
+    width: 100%;
+}
+
+#article_spiderman1 {
+    text-align: center;
+    font-size: 1.2em;
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+    border: 5px solid #d53737;
+    border-radius: 10px;
+    background-color: #000000;  
+}
+
+#article_spiderman2 {
+    text-align: center;
+    font-size: 1.2em;
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+    border: 5px solid #d53737;
+    border-radius: 10px;
+    background-color: #000000;
+}   
+
+#article_spiderman3 {
+    text-align: center;
+    font-size: 1.2em;
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+    border: 5px solid #d53737;
+    border-radius: 10px;
+    background-color: #000000;
+}   
+
+#article_spiderman4 {
+    text-align: center;
+    font-size: 1.2em;
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+    border: 5px solid #d53737;
+    border-radius: 10px;
+    background-color: #000000;
+}   
+
+#article_spiderman5 {
+    text-align: center;
+    font-size: 1.2em;
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+    border: 5px solid #d53737;
+    border-radius: 10px;
+    background-color: #000000;
+}   
+
+.text_spiderman {
+    font-size: 1.5em;
+    text-align: center;
+    background-color: #d53737;
+    margin: auto 5%;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.spiderman_video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    font-size: 1em;
+    color: #ffffff;
+    margin: 20px;
+}
+
+ul {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #0f4377a3;
+    color: white;
+    border: 2px solid #d53737;
+}
+
+li {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(213, 55, 55, 0.4);
+}
